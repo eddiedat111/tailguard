@@ -117,11 +117,15 @@ npm run dev                 # http://localhost:3000
 
 ## Screenshots
 
-| Dashboard | Decision log |
+| Dashboard | Policy guardrails |
 | --- | --- |
-| ![Dashboard](public/screenshots/dashboard.png) | ![Decision log](public/screenshots/decision-log.png) |
+| ![Dashboard](public/screenshots/dashboard.png) | ![Policy guardrails](public/screenshots/policy-panel.png) |
+| Decision log (rejections) | Executed attestation |
+| ![Decision log](public/screenshots/decision-log.png) | ![Executed attestation](public/screenshots/executed-attestation.png) |
 
 ## Demo
+
+▶️ [Watch the demo video (2 min, MP4)](https://raw.githubusercontent.com/eddiedat111/tailguard/master/demo.mp4) — live run: scan → score → one action attested on devnet → cooldown and per-action-cap rejections.
 
 See [DEMO.md](DEMO.md) for the ≤3-minute walkthrough script.
 
