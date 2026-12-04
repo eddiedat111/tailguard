@@ -1,0 +1,13 @@
+node_modules/
+.next/
+.env
+.env.local
+*.log
+.DS_Store
+
+# Runtime agent data — never commit secrets or live state.
+# The committed seed log (from a real smoke run) is the only exception.
+data/*
+!data/.gitkeep
+!data/decisions.seed.jsonl
+*.tsbuildinfo
